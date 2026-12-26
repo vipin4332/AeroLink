@@ -16,4 +16,4 @@ g++ -std=c++17 test/test_core.cpp -o test/test_core && ./test/test_core
 ## Recorded results (firmware v2.4)
 
 The project tests T0 to T12 passed. Packet loss in the radio pair test (T1) was about 0.6 % (19 November 2026).
-These results were recorded on v2.4, not on the current v2.5.
+The current v2.5 code has also been tested on the hardware.
