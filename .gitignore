@@ -1,0 +1,24 @@
+# Arduino / C++ build output
+build/
+*.bin
+*.elf
+*.map
+*.o
+test/test_core
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Flight and serial logs (may contain GPS positions)
+aerologs/
+*.tlog
+*.log
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

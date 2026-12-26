@@ -1,0 +1,8 @@
+item,quantity,notes
+ESP32-S3 DevKit N16R8,2,one AIR and one GROUND
+CC1101 433 MHz module with antenna,2,3.3 V only
+Pixhawk flight controller,1,ArduPilot firmware
+LED,2,link status
+330 ohm resistor,2,for the LEDs
+Jumper wires,1 set,
+USB-C data cable,2,
